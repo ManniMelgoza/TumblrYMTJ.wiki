@@ -2,36 +2,66 @@ BackEnd Flask API Routes
 
 ## 👤 Users
 
-Sign Up a User
+Sign-up a user
 > POST: /api/users/
 
-Log In a User
+Log-in a user
 > POST: /api/session/
 
 Logout
 > DELETE: /api/session/
 ***
 
-##  :envelope: POST
+## ✉️ POST
 
-Get all Posts
-> GET: /api/posts
+Get all posts
+> GET: /blog/username
 
-Get details of a Post from an id
-> GET: /api/post/:id
+Edit Post from an id
+> POST: /blog/username/:id
 
-Create a Post
-> POST: /api/posts
+Create a post
+> POST: /blog/username/new_post
+
+Delete post by id
+> DELETE: /blog/username/:id
 
 ***
 
-##  :handshake: Follows 
+## 🤝 Follows 
+
+Who the users is following
+> GET: /blog/follows
+
+Follow a user 
+> POST: /blog/:postId
+
+Unfollow a user 
+> DELETE: /blog/:postId
 
  ***
 
-## :heart: Likes
+## ❤️ Likes
+
+Get all Liked posts
+> GET: /blog/likes
+
+Like a post
+> POST: /blog/:postId/like
+
+Delete like post 
+> DELETE: /blog/:postId/like
 
  ***
 
-## :speech_balloon: Comments
+## 💬 Comments
+
+Get all comments
+> GET: /blog/comments
+
+Edit comment
+> POST: /blog/:postId:/commentsId
+
+Delete comments  
+> DELETE: /blog/:postId:/commentsId
 
