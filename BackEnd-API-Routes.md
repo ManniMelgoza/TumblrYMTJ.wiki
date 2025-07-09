@@ -1,6 +1,7 @@
 BackEnd Flask API Routes
 
-Follows 
-
-Likes
+:envelope: POST
+:handshake: Follows 
+:heart: Likes
+:speech_balloon: Comments
 
