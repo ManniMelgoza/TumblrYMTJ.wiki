@@ -2,4 +2,4 @@
 
 ## API Routes FrontEnd
 
-[TumblrYMTJ WireFrames](Documentation/TumblrYMTJ.pdf)
+[TumblrYMTJ WireFrames](https://github.com/ManniMelgoza/TumblrYMTJ/blob/main/Documentation/TumblrYMTJ.pdf)
