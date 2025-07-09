@@ -6,7 +6,7 @@ Hello User, Welcome to TumblrYMTJ a version of Tumblr. This clone has four main 
 > The backend API routes that will support the core features in the frontend. The way the frontend will communicate with the backend to feth data from the database.
 ***
 
-:page_facing_up: [Features List](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/FeaturesList)
+:page_facing_up: [Features List](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/Features-List)
 > List of required features the projects needs to be considered an MVP.
 
 ***
