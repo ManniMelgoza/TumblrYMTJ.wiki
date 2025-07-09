@@ -2,20 +2,21 @@
 
 Hello User, Welcome to TumblrYMTJ a version of Tumblr. This clone has four main features that you as a user can interact with. The main core features that you as a user will be able to do in this site are as follows. You will be able to to Post, Like, Comment and Follow
 
-:floppy_disk: [BackEnd API Routes](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/BackEnd-API-Routes)
+:open_file_folder:[BackEnd API Routes](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/BackEnd-API-Routes)
 
 ***
 
 [Features List](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/FeaturesList)
 
 ***
-[Redux State](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/Redux-State)
+:floppy_disk: [Redux State](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/Redux-State)
 
 ***
 [Schema Tables ](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/Schema)
 
 ***
-[WireFrames and FrontEnd API Routes](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/WireFrame-and-FrontEnd-API-Routes)
+:framed_picture: [WireFrames and FrontEnd API Routes](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/WireFrame-and-FrontEnd-API-Routes)
 
 ***
-[User Stories](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/User-Stories)
+:book:
+:open_book: [User Stories](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/User-Stories)
