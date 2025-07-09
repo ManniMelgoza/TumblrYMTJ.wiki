@@ -15,4 +15,7 @@ Hello User, Welcome to TumblrYMTJ a version of Tumblr. This clone has four main 
 [Schema Tables ](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/Schema)
 
 ***
+[WireFrames and FrontEnd API Routes](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/WireFrame-and-FrontEnd-API-Routes)
+
+***
 [User Stories](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/User-Stories)
