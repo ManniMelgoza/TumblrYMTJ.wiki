@@ -6,17 +6,16 @@ Hello User, Welcome to TumblrYMTJ a version of Tumblr. This clone has four main 
 
 ***
 
-[Features List](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/FeaturesList)
+:page_facing_up: [Features List](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/FeaturesList)
 
 ***
 :floppy_disk: [Redux State](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/Redux-State)
 
 ***
-[Schema Tables ](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/Schema)
+:hammer_and_wrench:[Schema Tables ](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/Schema)
 
 ***
 :framed_picture: [WireFrames and FrontEnd API Routes](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/WireFrame-and-FrontEnd-API-Routes)
 
 ***
-:book:
 :open_book: [User Stories](https://github.com/ManniMelgoza/TumblrYMTJ/wiki/User-Stories)
