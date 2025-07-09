@@ -1,5 +1,3 @@
-## Wireframes - TumblrYMTJ && API Routes FrontEnd
-
 ## 🏠 Landing Page 
 > (URL: https://tumblrYMTJ.com)
 >> The landing page will display all the post that have been added by users. The post will be display by 7 to 14 squares and every time the page is refreshed there will be a random choosing of new posts.
