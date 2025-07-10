@@ -15,3 +15,9 @@
 - As a user, I want to be able to view the posts that I have made, as well as be able to view posts that other registered users made.
 
 - As a user, I want to be able to edit posts that I have created.
+
+## Comment 
+
+## Like
+
+## Follows
