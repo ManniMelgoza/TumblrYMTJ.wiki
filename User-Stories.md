@@ -8,6 +8,8 @@
 
 - As a user, I want to be able to be redirected to the home page upon sign up, automatically logging me in so that I do not have to do it manually.
 
+- As a user, I want to be able to create a unique username.
+
 ## Posts
 
 - As a user, I want to be able to create a post that has a title, subtext, desription, and any media that I would like to add to it
@@ -16,8 +18,32 @@
 
 - As a user, I want to be able to edit posts that I have created.
 
+- As a user, I want to be able to delete any posts that I have made.
+
+- As a signed-out user, I would like to still be able to view all posts that others have created.
+
 ## Comment 
+
+- As a user, I want to be able to view all of the comments that are attached to a post.
+
+- As a user, I want to be able to make a comment for a post that I see.
+
+- As a user, I want to be able to edit any comments that I have made.
+
+- As a user, I want to be able to delete any comment that I make on a post.
 
 ## Like
 
+- As a user, I want to be able to view the number of likes a post has.
+
+- As a user, I want to be able to add a like to a post that I enjoyed seeing.
+
+- As a user, I want to be able to remove a like from a post if I decide I do not like it anymore.
+
+
 ## Follows
+
+- As a user, I want to be able to view all of the people I follow/are following me.
+
+- As a user, I want to be able to follow/unfollow another user.
+
