@@ -59,11 +59,11 @@ Delete like post
 ## 💬 Comments
 
 Get all comments
-> GET: /blog/comments
+> GET: /comments
 
 Edit comment
-> POST: /blog/:postId:/commentsId
+> POST: /:postId:/comments
 
 Delete comments  
-> DELETE: /blog/:postId:/commentsId
+> DELETE: /:postId:/comments
 
