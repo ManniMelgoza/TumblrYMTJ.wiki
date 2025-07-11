@@ -62,8 +62,8 @@ Get all comments
 > GET: /comments
 
 Edit comment
-> POST: /comments/post_id
+> POST: /comments/:post_id
 
 Delete comments  
-> DELETE: /comments/post_id
+> DELETE: /comments/:post_id
 
