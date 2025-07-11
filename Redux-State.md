@@ -4,12 +4,12 @@
   users: {
     1: {
       id: 1,
-      firstName: "Demo",
-      lastName: "User",
+      first_name: "Demo",
+      last_name: "User",
       username: "demo_user",
       email: "demo@aa.io",
-      createdAt: "2025-07-01T12:00:00Z",
-      updatedAt: "2025-07-01T12:00:00Z"
+      created_at: "2025-07-01T12:00:00Z",
+      updated_at: "2025-07-01T12:00:00Z"
     },
     2: {
       id: 2,
