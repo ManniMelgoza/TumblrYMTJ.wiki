@@ -5,54 +5,54 @@ For more detailed information [BackEndAPI_Dcoumentation](https://github.com/Mann
 ## 👤 Users
 
 Sign-up a user
-> POST: /api/users/
+> POST: /singup
 
 Log-in a user
-> POST: /api/session/
+> POST: /login
 
 Logout
-> DELETE: /api/session/
+> DELETE: /logout
 ***
 
 ## ✉️ POST
 
 Get all posts
-> GET: /blog/username
+> GET: /
 
 Edit Post from an id
-> POST: /blog/username/:id
+> POST: /username/:post_id
 
 Create a post
-> POST: /blog/username/new_post
+> POST: /username/new_post
 
 Delete post by id
-> DELETE: /blog/username/:id
+> DELETE: /username/:post_id
 
 ***
 
 ## 🤝 Follows 
 
 Who the users is following
-> GET: /blog/follows
+> GET: /follows
 
 Follow a user 
-> POST: /blog/:postId
+> POST: /:user_id
 
 Unfollow a user 
-> DELETE: /blog/:postId
+> DELETE: /:user_id
 
  ***
 
 ## ❤️ Likes
 
 Get all Liked posts
-> GET: /blog/likes
+> GET: /likes
 
 Like a post
-> POST: /blog/:postId/like
+> POST: /:postId
 
 Delete like post 
-> DELETE: /blog/:postId/like
+> DELETE: :postId
 
  ***
 
