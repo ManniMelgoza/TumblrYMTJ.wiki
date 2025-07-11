@@ -49,10 +49,10 @@ Get all Liked posts
 > GET: /likes
 
 Like a post
-> POST: /:postId
+> POST: /:post_id
 
 Delete like post 
-> DELETE: :postId
+> DELETE: /:post_id
 
  ***
 
@@ -62,8 +62,8 @@ Get all comments
 > GET: /comments
 
 Edit comment
-> POST: /:postId:/comments
+> POST: /comments/post_id
 
 Delete comments  
-> DELETE: /:postId:/comments
+> DELETE: /comments/post_id
 
