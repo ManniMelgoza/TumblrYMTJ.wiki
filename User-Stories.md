@@ -1,5 +1,3 @@
-# User Stories
-
 ## Authenticated Users
 
 ### Log in
